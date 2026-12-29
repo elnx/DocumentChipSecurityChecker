@@ -1,0 +1,768 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Offline passport/travel permit Document Signer certificate vulnerability checker"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Check passport/travel permit EF.SOD certificates offline"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "PassportChecker"
+    },
+    {
+      "name": "camera_reason",
+      "value": "Used to photograph the passport or travel permit MRZ for offline recognition"
+    },
+    {
+      "name": "app_title",
+      "value": "PassportChecker"
+    },
+    {
+      "name": "clear",
+      "value": "Clear"
+    },
+    {
+      "name": "scan_again",
+      "value": "Scan Again"
+    },
+    {
+      "name": "cancel_nfc",
+      "value": "Cancel NFC"
+    },
+    {
+      "name": "mrz_scanned",
+      "value": "MRZ scanned"
+    },
+    {
+      "name": "unknown_error",
+      "value": "Unknown error"
+    },
+    {
+      "name": "unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "copied_pem",
+      "value": "Copied DS Certificate PEM to clipboard (ready to paste into badkeys.info)"
+    },
+    {
+      "name": "copied_dg15",
+      "value": "Copied DG15 Chip Public Key PEM to clipboard"
+    },
+    {
+      "name": "copy_failed",
+      "value": "Copy failed: %s"
+    },
+    {
+      "name": "exported",
+      "value": "Exported %s"
+    },
+    {
+      "name": "export_failed",
+      "value": "Export failed: %s"
+    },
+    {
+      "name": "load_db_failed",
+      "value": "Failed to load weak_certs.json: %s"
+    },
+    {
+      "name": "db_loading",
+      "value": "Loading offline database..."
+    },
+    {
+      "name": "db_summary",
+      "value": "Offline DB: %s weak certs, %s weak primes%s."
+    },
+    {
+      "name": "db_suffix_pkd",
+      "value": ", %s ICAO PKD moduli"
+    },
+    {
+      "name": "db_suffix_crl",
+      "value": ", %s CRL revocations"
+    },
+    {
+      "name": "db_still_loading",
+      "value": "Vulnerability database is still loading."
+    },
+    {
+      "name": "nfc_unavailable_off",
+      "value": "NFC is turned off. Please enable NFC in device settings."
+    },
+    {
+      "name": "nfc_not_supported",
+      "value": "NFC is not supported on this device. You can still import a .sod or .pem file."
+    },
+    {
+      "name": "nfc_checking_availability",
+      "value": "Checking NFC availability..."
+    },
+    {
+      "name": "nfc_hold_phone",
+      "value": "Hold the back/top of your phone flat against the passport or travel permit chip..."
+    },
+    {
+      "name": "nfc_running_checks",
+      "value": "Running offline cryptographic checks..."
+    },
+    {
+      "name": "nfc_cancelled",
+      "value": "NFC scan cancelled."
+    },
+    {
+      "name": "nfc_wrong_key",
+      "value": "Chip authentication failed (wrongKey): check Document Number, DOB, and Expiry Date."
+    },
+    {
+      "name": "nfc_auth_failed",
+      "value": "Chip authentication failed: %s"
+    },
+    {
+      "name": "nfc_read_error",
+      "value": "NFC read error: %s"
+    },
+    {
+      "name": "invalid_mrz_data",
+      "value": "Invalid MRZ data: %s"
+    },
+    {
+      "name": "select_file",
+      "value": "Selecting file..."
+    },
+    {
+      "name": "selected_empty",
+      "value": "Selected file is empty."
+    },
+    {
+      "name": "file_too_large",
+      "value": "File is too large (%s bytes; max %s bytes)."
+    },
+    {
+      "name": "import_parsing",
+      "value": "Parsing certificate and running local checks..."
+    },
+    {
+      "name": "import_failed",
+      "value": "Import failed: %s"
+    },
+    {
+      "name": "unable_open_camera",
+      "value": "Unable to open camera: %s"
+    },
+    {
+      "name": "err_enter_passport",
+      "value": "Enter document number"
+    },
+    {
+      "name": "err_passport_format",
+      "value": "Use up to 9 letters/digits (A-Z, 0-9)"
+    },
+    {
+      "name": "err_enter_dob",
+      "value": "Enter DOB (YYMMDD)"
+    },
+    {
+      "name": "err_enter_expiry",
+      "value": "Enter Expiry (YYMMDD)"
+    },
+    {
+      "name": "err_dob_digits",
+      "value": "DOB must be 6 digits (YYMMDD)"
+    },
+    {
+      "name": "err_expiry_digits",
+      "value": "Expiry must be 6 digits (YYMMDD)"
+    },
+    {
+      "name": "err_invalid_month",
+      "value": "Invalid month in %s (01-12)"
+    },
+    {
+      "name": "err_invalid_day",
+      "value": "Invalid day in %s (01-31)"
+    },
+    {
+      "name": "err_invalid_calendar",
+      "value": "Invalid calendar date in %s"
+    },
+    {
+      "name": "label_dob",
+      "value": "DOB"
+    },
+    {
+      "name": "label_expiry",
+      "value": "Expiry"
+    },
+    {
+      "name": "nfc_status_session",
+      "value": "Establishing secure session (PACE/BAC)..."
+    },
+    {
+      "name": "nfc_status_reading_sod_only",
+      "value": "Reading EF.SOD (011D) only..."
+    },
+    {
+      "name": "nfc_status_reading_sod",
+      "value": "Reading EF.SOD (011D)..."
+    },
+    {
+      "name": "nfc_status_pa_reading",
+      "value": "Passive Auth: reading %s..."
+    },
+    {
+      "name": "nfc_status_reading_dg15",
+      "value": "Reading chip public key DG15 (010F)..."
+    },
+    {
+      "name": "info_offline_base",
+      "value": "100% offline."
+    },
+    {
+      "name": "info_full_pa",
+      "value": "Full Passive Auth is ON: reads all Data Groups listed in EF.SOD (including DG1/DG2) in memory to verify hashes, then discards them (never saved or shown)."
+    },
+    {
+      "name": "info_dg15",
+      "value": "Reads ONLY EF.SOD (011D) & DG15 chip key (010F) (plus optional EF.CardAccess 011C). Never reads DG1 (name) or DG2 (photo)."
+    },
+    {
+      "name": "info_default",
+      "value": "Reads ONLY EF.SOD (011D) (plus optional unauthenticated EF.CardAccess 011C for PACE). Never reads DG1 (name) or DG2 (photo)."
+    },
+    {
+      "name": "mrz_section_title",
+      "value": "MRZ Key Inputs (for BAC / PACE)"
+    },
+    {
+      "name": "mrz_section_subtitle",
+      "value": "Used locally to derive chip session keys only."
+    },
+    {
+      "name": "scan_mrz",
+      "value": "Scan MRZ"
+    },
+    {
+      "name": "passport_number",
+      "value": "Document Number"
+    },
+    {
+      "name": "passport_placeholder",
+      "value": "e.g. E12345678"
+    },
+    {
+      "name": "dob_label",
+      "value": "Date of Birth"
+    },
+    {
+      "name": "expiry_label",
+      "value": "Date of Expiry"
+    },
+    {
+      "name": "date_placeholder",
+      "value": "YYMMDD"
+    },
+    {
+      "name": "toggle_clear",
+      "value": "Clear MRZ inputs after scan"
+    },
+    {
+      "name": "toggle_dg15",
+      "value": "Check chip key (DG15)"
+    },
+    {
+      "name": "toggle_dg15_sub",
+      "value": "Optional, no personal info — checks document chip's own RSA key if present."
+    },
+    {
+      "name": "toggle_full_pa",
+      "value": "Full Passive Authentication"
+    },
+    {
+      "name": "toggle_full_pa_sub",
+      "value": "Optional — verifies all DG hashes against EF.SOD in memory and immediately discards DG1/DG2."
+    },
+    {
+      "name": "scan_nfc",
+      "value": "Scan Document (NFC)"
+    },
+    {
+      "name": "import_file",
+      "value": "Import .sod / .pem File"
+    },
+    {
+      "name": "vulnerability_report",
+      "value": "Vulnerability Report"
+    },
+    {
+      "name": "github_repo",
+      "value": "github.com/cyyself/PassportChecker"
+    },
+    {
+      "name": "overall_vulnerable",
+      "value": "Vulnerable / High Risk"
+    },
+    {
+      "name": "overall_safe",
+      "value": "Safe"
+    },
+    {
+      "name": "overall_inconclusive",
+      "value": "Inconclusive"
+    },
+    {
+      "name": "status_inconclusive_not_weak",
+      "value": "Not in known weak list. RSA Fermat and shared-prime GCD checks do not apply to %s keys."
+    },
+    {
+      "name": "status_inconclusive_dg15",
+      "value": "Requested DG15 chip key check could not be completed (%s)."
+    },
+    {
+      "name": "dg15_read_parse_error",
+      "value": "read/parse error"
+    },
+    {
+      "name": "risk_summary_none",
+      "value": "Not in known weak list or bundled CRL; local Fermat and shared-prime GCD checks were negative."
+    },
+    {
+      "name": "list_separator",
+      "value": "; "
+    },
+    {
+      "name": "risk_detected",
+      "value": "Risk detected: %s."
+    },
+    {
+      "name": "risk_reason_known",
+      "value": "matched known weak certificate list"
+    },
+    {
+      "name": "risk_reason_revoked",
+      "value": "revoked in ICAO PKD CRL"
+    },
+    {
+      "name": "risk_reason_fermat",
+      "value": "DS RSA key factored via Fermat"
+    },
+    {
+      "name": "risk_reason_gcd",
+      "value": "DS RSA key shares a prime factor (GCD)"
+    },
+    {
+      "name": "risk_reason_pa",
+      "value": "Passive Authentication failed (%s)"
+    },
+    {
+      "name": "risk_reason_pa_integrity",
+      "value": "integrity error"
+    },
+    {
+      "name": "risk_reason_dg15_hash",
+      "value": "DG15 chip key hash does not match EF.SOD"
+    },
+    {
+      "name": "risk_reason_dg15_weak",
+      "value": "document chip DG15 RSA key is weak"
+    },
+    {
+      "name": "responsible_title",
+      "value": "⚠ Responsible Disclosure"
+    },
+    {
+      "name": "responsible_body",
+      "value": "This weak key was not found in the local known-weak list or bundled ICAO PKD CRL snapshot (local lists may be incomplete). Do not publish private keys or personal document data (MRZ, document number, DG1/DG2). Report the finding privately to the issuing authority, your national CERT, or ICAO PKD (pkd@icao.int)."
+    },
+    {
+      "name": "find_cert",
+      "value": "Find National CERT (FIRST.org)"
+    },
+    {
+      "name": "vuln_checks_title",
+      "value": "Vulnerability Checks"
+    },
+    {
+      "name": "known_list_label",
+      "value": "Known List Match (hannob/passportcerts)"
+    },
+    {
+      "name": "known_matched",
+      "value": "MATCHED (%s) — %s"
+    },
+    {
+      "name": "known_category_known",
+      "value": "KNOWN WEAK"
+    },
+    {
+      "name": "known_category_fermat",
+      "value": "FERMAT"
+    },
+    {
+      "name": "known_category_gcd",
+      "value": "GCD"
+    },
+    {
+      "name": "known_category_roca",
+      "value": "ROCA"
+    },
+    {
+      "name": "known_matched_by_fp",
+      "value": "Fingerprint"
+    },
+    {
+      "name": "known_matched_by_issuer",
+      "value": "Issuer+Serial"
+    },
+    {
+      "name": "known_not_matched",
+      "value": "Not in known weak certificate list"
+    },
+    {
+      "name": "crl_label",
+      "value": "ICAO PKD CRL Revocation (Serial Number)"
+    },
+    {
+      "name": "crl_revoked",
+      "value": "REVOKED%s — DS serial number is listed in ICAO PKD CRL"
+    },
+    {
+      "name": "crl_date_suffix",
+      "value": " (%s)"
+    },
+    {
+      "name": "crl_not_found",
+      "value": "Not found in bundled ICAO PKD CRL snapshot (%s entries)"
+    },
+    {
+      "name": "fermat_label",
+      "value": "Fermat Factorization"
+    },
+    {
+      "name": "gcd_label",
+      "value": "Shared Prime (GCD)"
+    },
+    {
+      "name": "not_applicable",
+      "value": "Not applicable (%s key)"
+    },
+    {
+      "name": "fermat_vulnerable",
+      "value": "VULNERABLE — Factors p & q recovered in %s step(s) (%s ms)"
+    },
+    {
+      "name": "fermat_negative",
+      "value": "Negative (%s steps in %s ms)"
+    },
+    {
+      "name": "gcd_vulnerable",
+      "value": "VULNERABLE — Shared prime factor recovered (gcd > 1) in %s ms"
+    },
+    {
+      "name": "gcd_negative_pkd",
+      "value": "Negative (checked %s weak primes & %s ICAO PKD moduli in %s ms)"
+    },
+    {
+      "name": "gcd_negative",
+      "value": "Negative (checked %s known weak primes in %s ms)"
+    },
+    {
+      "name": "passive_title",
+      "value": "Passive Authentication (No CSCA Chain)"
+    },
+    {
+      "name": "pa_sig_label",
+      "value": "EF.SOD CMS Signature"
+    },
+    {
+      "name": "pa_sig_valid",
+      "value": "Valid — EF.SOD signature matches embedded DS key (CSCA root chain not verified)"
+    },
+    {
+      "name": "pa_sig_invalid",
+      "value": "Invalid — %s"
+    },
+    {
+      "name": "pa_sig_failed",
+      "value": "signature verification failed"
+    },
+    {
+      "name": "dg_hash_label",
+      "value": "Data Group Hashes"
+    },
+    {
+      "name": "dg_hash_valid",
+      "value": "Verified %s/%s group(s): %s (discarded from memory)"
+    },
+    {
+      "name": "dg_hash_incomplete",
+      "value": "Incomplete verification"
+    },
+    {
+      "name": "dg_hash_verified_suffix",
+      "value": " (verified: %s/%s)"
+    },
+    {
+      "name": "dg15_title",
+      "value": "Document Chip Key (DG15)"
+    },
+    {
+      "name": "dg15_absent",
+      "value": "DG15 (Active Authentication public key) is not present on this chip."
+    },
+    {
+      "name": "dg15_read_error",
+      "value": "Could not read DG15 from chip: %s"
+    },
+    {
+      "name": "dg15_nfc_error",
+      "value": "NFC error"
+    },
+    {
+      "name": "dg15_malformed",
+      "value": "Malformed DG15 key structure: %s"
+    },
+    {
+      "name": "dg15_invalid_asn1",
+      "value": "invalid ASN.1"
+    },
+    {
+      "name": "dg15_key_label",
+      "value": "Chip Public Key"
+    },
+    {
+      "name": "dg15_hash_label",
+      "value": "DG15 EF.SOD Hash Integrity"
+    },
+    {
+      "name": "dg15_hash_valid",
+      "value": "Verified — DG15 matches signed hash in EF.SOD"
+    },
+    {
+      "name": "dg15_hash_mismatch",
+      "value": "MISMATCH — DG15 does not match signed hash in EF.SOD"
+    },
+    {
+      "name": "dg15_fermat_label",
+      "value": "Chip Key Fermat Factorization"
+    },
+    {
+      "name": "dg15_fermat_vuln",
+      "value": "VULNERABLE — Chip RSA key factored in %s step(s)"
+    },
+    {
+      "name": "dg15_fermat_neg",
+      "value": "Negative (%s steps in %s ms)"
+    },
+    {
+      "name": "dg15_gcd_label",
+      "value": "Chip Key Shared Prime (GCD)"
+    },
+    {
+      "name": "dg15_gcd_vuln",
+      "value": "VULNERABLE — Shared prime factor recovered (gcd > 1)"
+    },
+    {
+      "name": "dg15_gcd_neg",
+      "value": "Negative (checked %s weak primes & %s PKD moduli in %s ms)"
+    },
+    {
+      "name": "copy_chip_pem",
+      "value": "Copy Chip Public Key PEM"
+    },
+    {
+      "name": "crl_title",
+      "value": "CRL Distribution Points"
+    },
+    {
+      "name": "crl_malformed",
+      "value": "Warning: CRL Distribution Points extension was present but could not be parsed."
+    },
+    {
+      "name": "crl_no_urls",
+      "value": "No CRL Distribution Point URLs embedded."
+    },
+    {
+      "name": "crl_misconfigured",
+      "value": "⚠ Misconfigured CRL URL (CHN_CHN.crl -> HTTP 404)"
+    },
+    {
+      "name": "crl_valid_urls",
+      "value": "Valid ICAO CRL URLs:\n%s"
+    },
+    {
+      "name": "cert_title",
+      "value": "Document Signer Certificate (%s)"
+    },
+    {
+      "name": "cert_subject",
+      "value": "Subject"
+    },
+    {
+      "name": "cert_issuer",
+      "value": "Issuer"
+    },
+    {
+      "name": "cert_serial",
+      "value": "Serial Number"
+    },
+    {
+      "name": "cert_fingerprint",
+      "value": "SHA-256 Fingerprint"
+    },
+    {
+      "name": "cert_pubkey",
+      "value": "Public Key"
+    },
+    {
+      "name": "cert_validity",
+      "value": "Validity"
+    },
+    {
+      "name": "copy_ds_pem",
+      "value": "Copy DS Cert PEM to Clipboard"
+    },
+    {
+      "name": "verify_badkeys",
+      "value": "Verify copied PEM on badkeys.info"
+    },
+    {
+      "name": "export_sod",
+      "value": "Export EF.SOD (%s bytes)"
+    },
+    {
+      "name": "export_pem",
+      "value": "Export DS Cert (.pem)"
+    },
+    {
+      "name": "camera_starting",
+      "value": "Starting camera..."
+    },
+    {
+      "name": "camera_permission_required",
+      "value": "Camera permission is required to scan the MRZ."
+    },
+    {
+      "name": "camera_none",
+      "value": "No camera is available on this device."
+    },
+    {
+      "name": "camera_no_photo",
+      "value": "Camera does not support photo capture."
+    },
+    {
+      "name": "camera_failed",
+      "value": "Camera failed: %s"
+    },
+    {
+      "name": "camera_align",
+      "value": "Align the MRZ lines in the frame"
+    },
+    {
+      "name": "camera_capturing",
+      "value": "Capturing..."
+    },
+    {
+      "name": "camera_capture_failed",
+      "value": "Capture failed: %s"
+    },
+    {
+      "name": "camera_recognizing",
+      "value": "Recognizing MRZ..."
+    },
+    {
+      "name": "camera_no_mrz",
+      "value": "No valid MRZ detected. Align the MRZ lines in the frame and try again."
+    },
+    {
+      "name": "camera_scan_failed",
+      "value": "MRZ scan failed: %s"
+    },
+    {
+      "name": "camera_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "camera_processing",
+      "value": "Processing..."
+    },
+    {
+      "name": "camera_capture",
+      "value": "Capture"
+    },
+    {
+      "name": "toast_url_copied",
+      "value": "Copied URL to clipboard"
+    },
+    {
+      "name": "toast_url_open_failed",
+      "value": "Could not open link"
+    },
+    {
+      "name": "help",
+      "value": "Help"
+    },
+    {
+      "name": "help_back",
+      "value": "Back"
+    },
+    {
+      "name": "help_title",
+      "value": "Help & About"
+    },
+    {
+      "name": "help_about_title",
+      "value": "About PassportChecker"
+    },
+    {
+      "name": "help_about_body",
+      "value": "PassportChecker is a 100% offline HarmonyOS ArkTS port of the open-source PassportChecker project (Flutter). It reads EF.SOD from an ePassport or Chinese travel permit chip and checks whether its Document Signer RSA key is affected by known weak-key vulnerabilities.\n\nOriginal project: https://github.com/cyyself/PassportChecker"
+    },
+    {
+      "name": "help_original_project",
+      "value": "Original Project (GitHub)"
+    },
+    {
+      "name": "help_vulnerability_report",
+      "value": "Vulnerability Report"
+    },
+    {
+      "name": "help_mrz_title",
+      "value": "Machine Readable Zone (MRZ)"
+    },
+    {
+      "name": "help_mrz_body",
+      "value": "The Machine Readable Zone (MRZ) is the two lines of machine-readable characters at the bottom of a passport data page (Chinese travel permits use one 30-character line). It contains the document number, date of birth, expiry date and check digits.\n\nNFC access (BAC/PACE) uses these fields locally to derive the chip session key. The MRZ is never uploaded and can be cleared automatically after scanning.\n\nMRZ recognition uses Huawei Core Vision Kit on-device text recognition and a local OCR-B pipeline. Both run entirely on-device: captured images and recognition results never leave the device, and no data is transmitted over the network."
+    },
+    {
+      "name": "help_license_title",
+      "value": "Open Source License"
+    },
+    {
+      "name": "help_license_summary",
+      "value": "This port is based on PassportChecker, licensed under the MIT License.\nCopyright (c) 2026 PassportChecker Contributors"
+    },
+    {
+      "name": "help_license_text",
+      "value": "MIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+    },
+    {
+      "name": "help_disclaimer_title",
+      "value": "Interpretation & Disclaimer"
+    },
+    {
+      "name": "help_disclaimer_body",
+      "value": "Results only reflect an offline check of the Document Signer RSA public key and certificate status in the chip's EF.SOD.\n\nA \"Vulnerable / High risk\" result only means the Document Signer RSA private key may be recoverable, misused, or at risk of revocation, which can affect trust in the document issuing chain. It does not mean the holder's personal data (name, photo, MRZ) has been leaked, nor that the chip itself has been cloned or tampered with.\n\nA \"Safe\" result only means no match was found in the bundled weak-key list, CRL snapshot, or locally executable checks; it does not guarantee absolute security. Results are for reference only and are not an official security certification."
+    },
+    {
+      "name": "help_dg_title",
+      "value": "Scan Options (DG15 / Full Passive Authentication)"
+    },
+    {
+      "name": "help_dg_body",
+      "value": "With both options off (default), the app reads only EF.SOD (011D) and optional EF.CardAccess (011C); it does not read DG1 (MRZ, name and other identity data) or DG2 (photo).\n\nCheck chip public key (DG15): additionally reads the chip's Active Authentication public key DG15 (010F), verifies its hash against EF.SOD, and checks the RSA key for weak-key risks such as Fermat factorization or shared prime factors. DG15 contains no personal name or photo, and this option does not read DG1/DG2.\n\nFull passive authentication: additionally reads every data group listed in EF.SOD (which may include DG1 and DG2), solely to verify each hash against EF.SOD in memory; the data is discarded immediately after verification and is never saved or displayed. It reads more data and takes longer; if DG15 check is also enabled, the DG15 key is analyzed as well."
+    }
+  ]
+}

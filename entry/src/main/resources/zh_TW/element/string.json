@@ -1,0 +1,768 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "离线护照/港澳台通行证文档签名证书漏洞检查工具"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "离线检查护照/港澳台通行证 EF.SOD 证书"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "证芯安检"
+    },
+    {
+      "name": "camera_reason",
+      "value": "用于拍摄护照或通行证机读码进行离线识别"
+    },
+    {
+      "name": "app_title",
+      "value": "证件芯片安全检查"
+    },
+    {
+      "name": "clear",
+      "value": "清除"
+    },
+    {
+      "name": "scan_again",
+      "value": "重新扫描"
+    },
+    {
+      "name": "cancel_nfc",
+      "value": "取消 NFC"
+    },
+    {
+      "name": "mrz_scanned",
+      "value": "已扫描机读码"
+    },
+    {
+      "name": "unknown_error",
+      "value": "未知错误"
+    },
+    {
+      "name": "unknown",
+      "value": "未知"
+    },
+    {
+      "name": "copied_pem",
+      "value": "已复制 DS 证书 PEM 到剪贴板（可粘贴到 badkeys.info）"
+    },
+    {
+      "name": "copied_dg15",
+      "value": "已复制 DG15 芯片公钥 PEM 到剪贴板"
+    },
+    {
+      "name": "copy_failed",
+      "value": "复制失败：%s"
+    },
+    {
+      "name": "exported",
+      "value": "已导出 %s"
+    },
+    {
+      "name": "export_failed",
+      "value": "导出失败：%s"
+    },
+    {
+      "name": "load_db_failed",
+      "value": "加载 weak_certs.json 失败：%s"
+    },
+    {
+      "name": "db_loading",
+      "value": "正在加载离线数据库..."
+    },
+    {
+      "name": "db_summary",
+      "value": "离线数据库：%s 个弱证书，%s 个弱素数%s。"
+    },
+    {
+      "name": "db_suffix_pkd",
+      "value": "，%s 个 ICAO PKD 模数"
+    },
+    {
+      "name": "db_suffix_crl",
+      "value": "，%s 条 CRL 吊销记录"
+    },
+    {
+      "name": "db_still_loading",
+      "value": "漏洞数据库仍在加载中。"
+    },
+    {
+      "name": "nfc_unavailable_off",
+      "value": "NFC 已关闭，请在系统设置中开启 NFC。"
+    },
+    {
+      "name": "nfc_not_supported",
+      "value": "此设备不支持 NFC。您仍可导入 .sod 或 .pem 文件。"
+    },
+    {
+      "name": "nfc_checking_availability",
+      "value": "正在检查 NFC 可用性..."
+    },
+    {
+      "name": "nfc_hold_phone",
+      "value": "请将手机背面/顶部平贴在护照或通行证芯片上..."
+    },
+    {
+      "name": "nfc_running_checks",
+      "value": "正在运行离线密码学检查..."
+    },
+    {
+      "name": "nfc_cancelled",
+      "value": "NFC 扫描已取消。"
+    },
+    {
+      "name": "nfc_wrong_key",
+      "value": "芯片认证失败（wrongKey）：请检查证件号码、出生日期和有效期。"
+    },
+    {
+      "name": "nfc_auth_failed",
+      "value": "芯片认证失败：%s"
+    },
+    {
+      "name": "nfc_read_error",
+      "value": "NFC 读取错误：%s"
+    },
+    {
+      "name": "invalid_mrz_data",
+      "value": "机读码数据无效：%s"
+    },
+    {
+      "name": "select_file",
+      "value": "正在选择文件..."
+    },
+    {
+      "name": "selected_empty",
+      "value": "所选文件为空。"
+    },
+    {
+      "name": "file_too_large",
+      "value": "文件过大（%s 字节；最大 %s 字节）。"
+    },
+    {
+      "name": "import_parsing",
+      "value": "正在解析证书并运行本地检查..."
+    },
+    {
+      "name": "import_failed",
+      "value": "导入失败：%s"
+    },
+    {
+      "name": "unable_open_camera",
+      "value": "无法打开相机：%s"
+    },
+    {
+      "name": "err_enter_passport",
+      "value": "请输入证件号码"
+    },
+    {
+      "name": "err_passport_format",
+      "value": "最多输入 9 位字母/数字（A-Z、0-9）"
+    },
+    {
+      "name": "err_enter_dob",
+      "value": "请输入出生日期（YYMMDD）"
+    },
+    {
+      "name": "err_enter_expiry",
+      "value": "请输入有效期（YYMMDD）"
+    },
+    {
+      "name": "err_dob_digits",
+      "value": "出生日期必须为 6 位数字（YYMMDD）"
+    },
+    {
+      "name": "err_expiry_digits",
+      "value": "有效期必须为 6 位数字（YYMMDD）"
+    },
+    {
+      "name": "err_invalid_month",
+      "value": "%s 中的月份无效（01-12）"
+    },
+    {
+      "name": "err_invalid_day",
+      "value": "%s 中的日期无效（01-31）"
+    },
+    {
+      "name": "err_invalid_calendar",
+      "value": "%s 中的日历日期无效"
+    },
+    {
+      "name": "label_dob",
+      "value": "出生日期"
+    },
+    {
+      "name": "label_expiry",
+      "value": "有效期"
+    },
+    {
+      "name": "nfc_status_session",
+      "value": "正在建立安全会话（PACE/BAC）..."
+    },
+    {
+      "name": "nfc_status_reading_sod_only",
+      "value": "正在仅读取 EF.SOD（011D）..."
+    },
+    {
+      "name": "nfc_status_reading_sod",
+      "value": "正在读取 EF.SOD（011D）..."
+    },
+    {
+      "name": "nfc_status_pa_reading",
+      "value": "被动认证：正在读取 %s..."
+    },
+    {
+      "name": "nfc_status_reading_dg15",
+      "value": "正在读取芯片公钥 DG15（010F）..."
+    },
+    {
+      "name": "info_offline_base",
+      "value": "100% 离线。"
+    },
+    {
+      "name": "info_full_pa",
+      "value": "完整被动认证已开启：在内存中读取 EF.SOD 列出的所有数据组（包括 DG1/DG2）以校验哈希，随后立即丢弃（不会保存或显示）。"
+    },
+    {
+      "name": "info_dg15",
+      "value": "仅读取 EF.SOD（011D）和 DG15 芯片公钥（010F）（以及可选的 EF.CardAccess 011C）。绝不读取 DG1（姓名）或 DG2（照片）。"
+    },
+    {
+      "name": "info_default",
+      "value": "仅读取 EF.SOD（011D）（以及用于 PACE 的可选未认证 EF.CardAccess 011C）。绝不读取 DG1（姓名）或 DG2（照片）。"
+    },
+    {
+      "name": "mrz_section_title",
+      "value": "证件机读码（用于 BAC / PACE）"
+    },
+    {
+      "name": "mrz_section_subtitle",
+      "value": "仅在本地用于派生芯片会话密钥。"
+    },
+    {
+      "name": "scan_mrz",
+      "value": "扫描机读码"
+    },
+    {
+      "name": "passport_number",
+      "value": "证件号码"
+    },
+    {
+      "name": "passport_placeholder",
+      "value": "例如 E12345678"
+    },
+    {
+      "name": "dob_label",
+      "value": "出生日期"
+    },
+    {
+      "name": "expiry_label",
+      "value": "有效期至"
+    },
+    {
+      "name": "date_placeholder",
+      "value": "YYMMDD"
+    },
+    {
+      "name": "toggle_clear",
+      "value": "扫描后清除机读码输入"
+    },
+    {
+      "name": "toggle_dg15",
+      "value": "检查芯片公钥（DG15）"
+    },
+    {
+      "name": "toggle_dg15_sub",
+      "value": "可选，不涉及个人信息——检查证件芯片自身的 RSA 公钥（如存在）。"
+    },
+    {
+      "name": "toggle_full_pa",
+      "value": "完整被动认证"
+    },
+    {
+      "name": "toggle_full_pa_sub",
+      "value": "可选——在内存中校验所有 DG 哈希与 EF.SOD 是否一致，随后立即丢弃 DG1/DG2。"
+    },
+    {
+      "name": "scan_nfc",
+      "value": "扫描证件（NFC）"
+    },
+    {
+      "name": "import_file",
+      "value": "导入 .sod / .pem 文件"
+    },
+    {
+      "name": "vulnerability_report",
+      "value": "漏洞报告"
+    },
+    {
+      "name": "github_repo",
+      "value": "github.com/cyyself/PassportChecker"
+    },
+    {
+      "name": "overall_vulnerable",
+      "value": "存在漏洞 / 高风险"
+    },
+    {
+      "name": "overall_safe",
+      "value": "安全"
+    },
+    {
+      "name": "overall_inconclusive",
+      "value": "无法确定"
+    },
+    {
+      "name": "status_inconclusive_not_weak",
+      "value": "不在已知弱证书列表中。RSA 费马分解和共享素数 GCD 检查不适用于 %s 密钥。"
+    },
+    {
+      "name": "status_inconclusive_dg15",
+      "value": "请求的 DG15 芯片公钥检查未能完成（%s）。"
+    },
+    {
+      "name": "dg15_read_parse_error",
+      "value": "读取/解析错误"
+    },
+    {
+      "name": "risk_summary_none",
+      "value": "不在已知弱证书列表或内置 CRL 中；本地费马分解和共享素数 GCD 检查均为阴性。"
+    },
+    {
+      "name": "list_separator",
+      "value": "；"
+    },
+    {
+      "name": "risk_detected",
+      "value": "检测到风险：%s。"
+    },
+    {
+      "name": "risk_reason_known",
+      "value": "命中已知弱证书列表"
+    },
+    {
+      "name": "risk_reason_revoked",
+      "value": "已在 ICAO PKD CRL 中吊销"
+    },
+    {
+      "name": "risk_reason_fermat",
+      "value": "DS RSA 密钥可被费马分解"
+    },
+    {
+      "name": "risk_reason_gcd",
+      "value": "DS RSA 密钥存在共享素因子（GCD）"
+    },
+    {
+      "name": "risk_reason_pa",
+      "value": "被动认证失败（%s）"
+    },
+    {
+      "name": "risk_reason_pa_integrity",
+      "value": "完整性错误"
+    },
+    {
+      "name": "risk_reason_dg15_hash",
+      "value": "DG15 芯片公钥哈希与 EF.SOD 不匹配"
+    },
+    {
+      "name": "risk_reason_dg15_weak",
+      "value": "证件芯片 DG15 RSA 密钥较弱"
+    },
+    {
+      "name": "responsible_title",
+      "value": "⚠ 负责任的漏洞披露"
+    },
+    {
+      "name": "responsible_body",
+      "value": "此弱密钥未出现在本地已知弱密钥列表或内置 ICAO PKD CRL 快照中（本地列表可能不完整）。请勿公开私钥或个人证件数据（机读码、证件号码、DG1/DG2）。请私下向签发机构、所在国家/地区的 CERT 或 ICAO PKD（pkd@icao.int）报告。"
+    },
+    {
+      "name": "find_cert",
+      "value": "查找国家 CERT（FIRST.org）"
+    },
+    {
+      "name": "vuln_checks_title",
+      "value": "漏洞检查"
+    },
+    {
+      "name": "known_list_label",
+      "value": "已知列表匹配（hannob/passportcerts）"
+    },
+    {
+      "name": "known_matched",
+      "value": "已匹配（%s）——%s"
+    },
+    {
+      "name": "known_category_known",
+      "value": "已知弱密钥"
+    },
+    {
+      "name": "known_category_fermat",
+      "value": "费马分解"
+    },
+    {
+      "name": "known_category_gcd",
+      "value": "GCD"
+    },
+    {
+      "name": "known_category_roca",
+      "value": "ROCA"
+    },
+    {
+      "name": "known_matched_by_fp",
+      "value": "指纹"
+    },
+    {
+      "name": "known_matched_by_issuer",
+      "value": "签发者+序列号"
+    },
+    {
+      "name": "known_not_matched",
+      "value": "不在已知弱证书列表中"
+    },
+    {
+      "name": "crl_label",
+      "value": "ICAO PKD CRL 吊销检查（序列号）"
+    },
+    {
+      "name": "crl_revoked",
+      "value": "已吊销%s——DS 序列号列于 ICAO PKD CRL"
+    },
+    {
+      "name": "crl_date_suffix",
+      "value": "（%s）"
+    },
+    {
+      "name": "crl_not_found",
+      "value": "未在内置 ICAO PKD CRL 快照中找到（%s 条记录）"
+    },
+    {
+      "name": "fermat_label",
+      "value": "费马分解"
+    },
+    {
+      "name": "gcd_label",
+      "value": "共享素数（GCD）"
+    },
+    {
+      "name": "not_applicable",
+      "value": "不适用（%s 密钥）"
+    },
+    {
+      "name": "fermat_vulnerable",
+      "value": "存在漏洞——经过 %s 步恢复因子 p 和 q（%s ms）"
+    },
+    {
+      "name": "fermat_negative",
+      "value": "阴性（%s 步，耗时 %s ms）"
+    },
+    {
+      "name": "gcd_vulnerable",
+      "value": "存在漏洞——在 %s ms 内恢复共享素因子（gcd > 1）"
+    },
+    {
+      "name": "gcd_negative_pkd",
+      "value": "阴性（检查了 %s 个弱素数及 %s 个 ICAO PKD 模数，耗时 %s ms）"
+    },
+    {
+      "name": "gcd_negative",
+      "value": "阴性（检查了 %s 个已知弱素数，耗时 %s ms）"
+    },
+    {
+      "name": "passive_title",
+      "value": "被动认证（不含 CSCA 链验证）"
+    },
+    {
+      "name": "pa_sig_label",
+      "value": "EF.SOD CMS 签名"
+    },
+    {
+      "name": "pa_sig_valid",
+      "value": "有效——EF.SOD 签名与内嵌 DS 公钥匹配（未验证 CSCA 根证书链）"
+    },
+    {
+      "name": "pa_sig_invalid",
+      "value": "无效——%s"
+    },
+    {
+      "name": "pa_sig_failed",
+      "value": "签名验证失败"
+    },
+    {
+      "name": "dg_hash_label",
+      "value": "数据组哈希"
+    },
+    {
+      "name": "dg_hash_valid",
+      "value": "已验证 %s/%s 个数据组：%s（已从内存丢弃）"
+    },
+    {
+      "name": "dg_hash_incomplete",
+      "value": "验证不完整"
+    },
+    {
+      "name": "dg_hash_verified_suffix",
+      "value": "（已验证：%s/%s）"
+    },
+    {
+      "name": "dg15_title",
+      "value": "证件芯片公钥（DG15）"
+    },
+    {
+      "name": "dg15_absent",
+      "value": "此芯片不包含 DG15（主动认证公钥）。"
+    },
+    {
+      "name": "dg15_read_error",
+      "value": "无法从芯片读取 DG15：%s"
+    },
+    {
+      "name": "dg15_nfc_error",
+      "value": "NFC 错误"
+    },
+    {
+      "name": "dg15_malformed",
+      "value": "DG15 密钥结构格式错误：%s"
+    },
+    {
+      "name": "dg15_invalid_asn1",
+      "value": "无效的 ASN.1"
+    },
+    {
+      "name": "dg15_key_label",
+      "value": "芯片公钥"
+    },
+    {
+      "name": "dg15_hash_label",
+      "value": "DG15 EF.SOD 哈希完整性"
+    },
+    {
+      "name": "dg15_hash_valid",
+      "value": "已验证——DG15 与 EF.SOD 中的签名哈希一致"
+    },
+    {
+      "name": "dg15_hash_mismatch",
+      "value": "不匹配——DG15 与 EF.SOD 中的签名哈希不一致"
+    },
+    {
+      "name": "dg15_fermat_label",
+      "value": "芯片公钥费马分解"
+    },
+    {
+      "name": "dg15_fermat_vuln",
+      "value": "存在漏洞——经过 %s 步分解芯片 RSA 密钥"
+    },
+    {
+      "name": "dg15_fermat_neg",
+      "value": "阴性（%s 步，耗时 %s ms）"
+    },
+    {
+      "name": "dg15_gcd_label",
+      "value": "芯片公钥共享素数（GCD）"
+    },
+    {
+      "name": "dg15_gcd_vuln",
+      "value": "存在漏洞——恢复共享素因子（gcd > 1）"
+    },
+    {
+      "name": "dg15_gcd_neg",
+      "value": "阴性（检查了 %s 个弱素数及 %s 个 PKD 模数，耗时 %s ms）"
+    },
+    {
+      "name": "copy_chip_pem",
+      "value": "复制芯片公钥 PEM"
+    },
+    {
+      "name": "crl_title",
+      "value": "CRL 分发点"
+    },
+    {
+      "name": "crl_malformed",
+      "value": "警告：存在 CRL 分发点扩展，但无法解析。"
+    },
+    {
+      "name": "crl_no_urls",
+      "value": "未嵌入 CRL 分发点 URL。"
+    },
+    {
+      "name": "crl_misconfigured",
+      "value": "⚠ CRL URL 配置错误（CHN_CHN.crl -> HTTP 404）"
+    },
+    {
+      "name": "crl_valid_urls",
+      "value": "有效的 ICAO CRL URL：\n%s"
+    },
+    {
+      "name": "cert_title",
+      "value": "文档签名证书（%s）"
+    },
+    {
+      "name": "cert_subject",
+      "value": "主题"
+    },
+    {
+      "name": "cert_issuer",
+      "value": "签发者"
+    },
+    {
+      "name": "cert_serial",
+      "value": "序列号"
+    },
+    {
+      "name": "cert_fingerprint",
+      "value": "SHA-256 指纹"
+    },
+    {
+      "name": "cert_pubkey",
+      "value": "公钥"
+    },
+    {
+      "name": "cert_validity",
+      "value": "有效期"
+    },
+    {
+      "name": "copy_ds_pem",
+      "value": "复制 DS 证书 PEM 到剪贴板"
+    },
+    {
+      "name": "verify_badkeys",
+      "value": "在 badkeys.info 上验证已复制的 PEM"
+    },
+    {
+      "name": "export_sod",
+      "value": "导出 EF.SOD（%s 字节）"
+    },
+    {
+      "name": "export_pem",
+      "value": "导出 DS 证书（.pem）"
+    },
+    {
+      "name": "camera_starting",
+      "value": "正在启动相机..."
+    },
+    {
+      "name": "camera_permission_required",
+      "value": "需要相机权限才能扫描证件机读码。"
+    },
+    {
+      "name": "camera_none",
+      "value": "此设备没有可用的相机。"
+    },
+    {
+      "name": "camera_no_photo",
+      "value": "相机不支持拍照。"
+    },
+    {
+      "name": "camera_failed",
+      "value": "相机启动失败：%s"
+    },
+    {
+      "name": "camera_align",
+      "value": "请将证件机读码行对准取景框"
+    },
+    {
+      "name": "camera_capturing",
+      "value": "正在拍摄..."
+    },
+    {
+      "name": "camera_capture_failed",
+      "value": "拍摄失败：%s"
+    },
+    {
+      "name": "camera_recognizing",
+      "value": "正在识别证件机读码..."
+    },
+    {
+      "name": "camera_no_mrz",
+      "value": "未检测到有效的证件机读码。请将机读码行对准取景框后重试。"
+    },
+    {
+      "name": "camera_scan_failed",
+      "value": "证件机读码扫描失败：%s"
+    },
+    {
+      "name": "camera_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "camera_processing",
+      "value": "处理中..."
+    },
+    {
+      "name": "camera_capture",
+      "value": "拍摄"
+    },
+    {
+      "name": "toast_url_copied",
+      "value": "已复制 URL 到剪贴板"
+    },
+    {
+      "name": "toast_url_open_failed",
+      "value": "无法打开链接"
+    },
+    {
+      "name": "help",
+      "value": "帮助"
+    },
+    {
+      "name": "help_back",
+      "value": "返回"
+    },
+    {
+      "name": "help_title",
+      "value": "帮助与关于"
+    },
+    {
+      "name": "help_about_title",
+      "value": "关于 PassportChecker"
+    },
+    {
+      "name": "help_about_body",
+      "value": "PassportChecker 是开源项目 PassportChecker（Flutter）的 100% 离线 HarmonyOS ArkTS 移植版。应用通过 NFC 读取电子护照或港澳台通行证芯片中的 EF.SOD，并在本地检查其文档签名 RSA 密钥是否受已知弱密钥漏洞影响。\n\n原始项目：https://github.com/cyyself/PassportChecker"
+    },
+    {
+      "name": "help_original_project",
+      "value": "原始项目（GitHub）"
+    },
+    {
+      "name": "help_vulnerability_report",
+      "value": "漏洞报告"
+    },
+    {
+      "name": "help_mrz_title",
+      "value": "护照/通行证机读码（MRZ）"
+    },
+    {
+      "name": "help_mrz_body",
+      "value": "护照机读码（Machine Readable Zone，MRZ）是护照资料页底部的两行机器可读字符（中国往来港澳/台湾通行证为一行 30 位字符），包含证件号码、出生日期、有效期和校验位。\n\nNFC 读取芯片时，BAC/PACE 仅在本地使用这些字段派生会话密钥；机读码不会上传，也可以在扫描后自动清除。\n\n機讀碼辨識使用華為 Core Vision Kit 端側文字辨識和本地 OCR-B 方案；兩種方式均在裝置本地完成，拍攝影像和辨識結果不出端，不透過網路傳輸任何資料。"
+    },
+    {
+      "name": "help_license_title",
+      "value": "开源许可证"
+    },
+    {
+      "name": "help_license_summary",
+      "value": "本移植版基于 PassportChecker，依据 MIT 许可证分发。\nCopyright (c) 2026 PassportChecker Contributors"
+    },
+    {
+      "name": "help_license_text",
+      "value": "MIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+    },
+    {
+      "name": "help_disclaimer_title",
+      "value": "結果說明與免責聲明"
+    },
+    {
+      "name": "help_disclaimer_body",
+      "value": "檢測結果僅針對證件晶片中 EF.SOD 的文件簽署（Document Signer）RSA 公鑰及憑證狀態做離線檢查。\n\n若檢測為「存在漏洞 / 高風險」，僅表示該文件簽署 RSA 私鑰存在被恢復、濫用或被撤銷的風險，可能影響證件簽發鏈的可信度；並不代表持證人的姓名、照片、機讀碼等隱私資訊已經洩露，也不代表證件晶片本身被複製或篡改。\n\n若檢測為「安全」，僅表示未命中目前內建的已知弱密鑰清單、CRL 快照及本地可執行的檢查項，不能保證絕對安全。本應用結果僅供參考，不構成官方安全認證。"
+    },
+    {
+      "name": "help_dg_title",
+      "value": "掃描選項說明（DG15 / 完整被動認證）"
+    },
+    {
+      "name": "help_dg_body",
+      "value": "預設關閉兩項時，只讀取 EF.SOD（011D）和可選的 EF.CardAccess（011C），不讀取 DG1（機讀碼、姓名等身分資料）或 DG2（照片）。\n\n檢查晶片公鑰（DG15）：額外讀取晶片主動認證公鑰 DG15（010F），驗證其與 EF.SOD 的雜湊是否一致，並檢查該 RSA 公鑰是否存在費馬分解或共享質因子等弱金鑰風險。DG15 不含個人姓名或照片，此選項不會讀取 DG1/DG2。\n\n完整被動認證：額外讀取 EF.SOD 中列出的所有資料組（可能包括 DG1 和 DG2），僅用於在記憶體中逐一核對雜湊是否與 EF.SOD 一致，驗證後立即丟棄，不儲存也不顯示。開啟後需要讀取更多晶片資料，耗時更長；若同時開啟 DG15 檢查，也會對 DG15 公鑰做弱金鑰分析。"
+    }
+  ]
+}

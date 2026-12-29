@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "source": "https://github.com/hannob/passportcerts",
+  "generated_at": "2026-12-29T08:39:23Z",
+  "affected_fingerprints": [
+    "030C0A3B2E9B881E2B4D8A481425610FB98FABF5D554E70028C6D9471A0DBD68",
+    "038122FA73F46135770D0B7E9E46235735EA4990305250771FEB6BC501095E0C",
+    "11F0EE3013BE4214A88021E0D231F5F4FB90B8BDA98E9D00208ECE53691F9438",
+    "123C820AD809F59A6400E69B25DE856A96720E43C57557D3EA76BFBF3478079F",
+    "161B635E31879D26C48DE8806BE0A8CC260867AC813D38EE12D9D5D5AF3BEAE7",
+    "165B850D8C2264AD5691565CBB4F376867CB017DD2D356289617F8488E46221D",
+    "181A1F6006F9C09EEAB9D81A056FA0AA1EF321E3FB405C41D4A74F023815A070",
+    "23C2FE8ACEEF2625A1656B90C9E3245C42B4A53E2C990948B43449598C38AB5B",
+    "25B8F3EA831E5E4830B474D82295EBE69701C8D4EB901BC5341A3745E6D684DE",
+    "265FD9EC7471601CB2685946DCFDDF12DCBDA7C8542AFFB52428849C7970CE0E",
+    "3209DA8023372E113E30A3F436D68188BEDDCF69E7FD6F5FE1138EBEB59BDBFD",
+    "32E0CBBD22A39FB4FFEC7A8D20AADB30624D519146BD03CC8C58540DF8DBE6D7",
+    "3709CA84C0F43652849C87E3972478F0A7A7F911325000C3C27D7B0B763BD7CC",
+    "38F0A110AD7AA5559AF4877F8F650B3E059459CAEBB6114E8D28E88A5A3F8334",
+    "4171A7A571122DA7B48AC65F04B256E95D6A38A14A76123A6F29223DC48E09C6",
+    "437C7AECD6CE96458182C5DE1492E91A5D879544E5591328DA7497920C1687BB",
+    "49EE08FE0FE6DE958CF53B4CC441B25C49F9830A24AAB76FDEE0EB68E7CF4FEA",
+    "4AF04A6E504065E17F86861767DEC2B86501C190EE3DFF40E719E7F8F19CAD4C",
+    "4D81F6C4416FA1DD1061B7B5FDCAA5AAC7AA8A333881B8108132211EAF4EBC30",
+    "4FA0F45B6D98E44B547F64515732164DBEA54EF7FCC34E6B1966BC0A3B7AC8C2",
+    "4FBA67E73636595D9A0167EC52B4EECD478823B2CFCFE103A92382A932D40181",
+    "63F92FF7CD222BD234659B183D983650CA7D5682984B4493CE7554A6009F22CB",
+    "7020453B381467C62D2891456EF2E746AB531F49AF1166AED1093A71491C5B97",
+    "7658F37309792ED64C4B76FFD1F5B690861CB58E1DEB33A3663688F21F0B8275",
+    "79B9019565C3AC73F1839034387C3346C76720907026ED7F2C24470BBB373EF1",
+    "7A6DF63593DF6D7B942FC7C39B87E77F93819B091BED5242164D4D8A9BA78C40",
+    "7D13D6E5C6A8CD5E7C16E8930516B3FE35BEC3740598F6BB323CE878DFEF9400",
+    "7D3F205105197ED82876BC6C9CF8387281ECF1EC5F4B88131C9F42344E396C5E",
+    "7ED4BC8AD3DF2F1089E96E117A43AB41F76CC580E46240A0A09C51BD01F09DA3",
+    "8A279593E0B037CCEC89C7355336ED2AEC1093E34072743581E89E5C21FF1917",
+    "8BDBC7BA95F5ACEB03DD8ADC632AE845A275742B17DDC8124B00D6E5B7DA1BE6",
+    "8EBF0CCEF70A727A52640730AA6C54BF05E7CDE251B269C3C6289BF50D466CB6",
+    "8ECA985B1689D14C523DC63999299166D63E91F38E1CB982C9CA94D1B4D2E802",
+    "8F69E315A596231943E1D6C249586D540D1FB6A3BD85C800B0759DBB5564CF12",
+    "9107DAC050B7A2A2C8B0E2DA2B6BB8D14B65AF45920C14BDF7317CDF7FE22AFD",
+    "9F24E8CCE605CA4EE0E34686CB44B0C461B5934F8733905116F809AA35DAA010",
+    "A5FEAE9628EA029DAF25710933FCDA58AD32B395976BFE2CB7007D26C4C52634",
+    "A7C1F1A5D2564D9380E18D4AFB39EC5E5F173DC77AB55FB23FBFA172C511F842",
+    "B1D7208449236BE410CC79412CFD61D1B54DE3441BD53376BE7D94195BDDEAF3",
+    "B23470431923791E8C21E9B09C158FB6A0E5557F831041EFFEFB72CA83C4E6F2",
+    "B6546A08C5B11A45A14D208F5553E8B87CECAFCDDCF6EED850033F8D3D760218",
+    "B99ABC5AF8629EE14BF88353A9250E21214FF93211C3E464857FE449DD303161",
+    "BADE8EBE48B6D87E680CF172AC7D854CA3BD970EE3DD48368C22E90D2B5AF573",
+    "BFC342404AFBF50A3C4E485A10D295FC2B4E09CCC9D26869163D4D74F1B58211",
+    "C974DA5450F8AD1CF135D03ADD7E32E205CD001C63B8BC04F92C6A237A46DC02",
+    "CCC44E88FBC0EF57CCC31336F6EE56F2EE2FE7791DB3558F256DC59308135D21",
+    "CD07FD8D367F07AAC318F9BA810AB05CE7E0EEAF917268E92AAEB412E19FDA63",
+    "DF56DC2E2A9ACC56BB43D7F1EFEDC0ABD86667AA57E6541E7DFE6D492DBB3B0C",
+    "E44FD6CDF80CF182B33A53C3E7A12853F4B1D30FC34A4E443B501C2B4E831D1C",
+    "E9C99257431CE1AC92212F1313D3FBC01D556D6E05512FD269889D8D0FBC6596",
+    "EC89BF9FA195AC76C4125A172B283571A687E59364998C3FB08313E674E24145",
+    "ECC0EA96C9D661C91B0A21B0E484FA7094D3FECCB78377CAF2D13EBD2B5B3E3C",
+    "EEF40604DFC7A2940885C0D46AF123F8398BC8F326F02241BC9A02B6B0950EF7",
+    "F6B680492D6CE8611797B3DF09EED313628E4AAFA2017213FA5760CB7B95E7F3",
+    "F6C9D1AA366D19B2016556BE8A228424DCAA87022E4935F1061FE69D9935C1DF",
+    "F73C4443F0127F26F422EEDF852DBD5517C92B9F9D34E5F9010BCBEB0051D235",
+    "F748BA48FDB8C550A605FF8468A801A1DA7C31B21175059A5666A90C0421A6E5",
+    "F85548CFBCAA9D324CA4D0F05B173000257F2BFE36572D92E0E5BA71FDE45052",
+    "FFD4FE2EC045D20F53C6C2FDE2F0C1F5BEB09A072CE23A32458B5B46B72FCBE0"
+  ],
+  "affected_serials": [
+    "1075D04C83EDC4CC",
+    "136857CCCB1BB981",
+    "146D74F68242DDD0",
+    "14CC5C672C70F037",
+    "178D3FCCF9A76715",
+    "19D41830C3077A79",
+    "1C8CEA26DD91B7C6",
+    "1C973C19CC5E6272",
+    "1F0053CE6766A0EB",
+    "1F89706EE06852FB",
+    "21BDA1146B299D9B",
+    "226F0CDA63F6CC87",
+    "25433A8FB0E616B8",
+    "27F6BC1F57BD2EC9",
+    "28AA8621733BB6A1",
+    "2945F906529705F6",
+    "2B85E4B83773FFBE",
+    "2EFE655C38E0E0B5",
+    "327599C95CA7D131",
+    "33E65D11A18B9C5E",
+    "33E7B6FAA0176652",
+    "3448B76A46D00AC4",
+    "35DC5A6EC7F04FBC",
+    "363EBC21DFB2063A",
+    "37C9F71BB450CB06",
+    "38211A8BD9E0833D",
+    "3CFE2E49F8C53766",
+    "3E012F1EB2CE6377",
+    "3F017AD3D9B6A16B",
+    "4225284F6AB3EB44",
+    "42CDAF1FE1DAE616",
+    "451CB37BA68CC39C",
+    "48ED766772C961EF",
+    "4EFBAE2B778F2AA5",
+    "5081F88CA996F29F",
+    "51CBEAC0CEFF0432",
+    "525F768FEF34058A",
+    "52DA0F975A1C2F29",
+    "565B16AFF398235A",
+    "567FD32378C08FA2",
+    "5B29E47D9CA6BFF2",
+    "5CF050D7EC8F75FC",
+    "5E3FC24D8D1539BA",
+    "5E59113C37AE3289",
+    "5E8C6B3EF2A23C22",
+    "5FEB71D375FC3830",
+    "60556228",
+    "657744D3EF9CC699",
+    "6673F8423566FE2A",
+    "6A4E86F7082F1E1E",
+    "6AB1B957C315720F",
+    "6CE446479F18CC57",
+    "6D1825A7378A7908",
+    "6D208BB76B39A194",
+    "6E560B451FC2595D",
+    "76B037AACDF1585E",
+    "7B2BF45CFCB91B6E",
+    "7CBD9289E56681C4",
+    "7F694CC39F232029"
+  ],
+  "weak_primes": [
+    "c9251c826ffa3ef64589cf1a0760d6957fb04c31a104f2d0668e6e7d3575ba3e9ad6c109d1ff001688cf318f2f0725aeb771df5875d129db5f9758950c13d3a7e994b0ba94b0d11c7f02acae09d15cc1423b19b70d42926cdaea01e6fdd58de7693ea1fdee721a6e74c61c7e97793fd9b45890c19b222e750c2f5b0a04e9fa4b",
+    "c963579bf7e47ab547310c9a590ac3cce29ed3d0ae82d16b9f9a99b20548e28fac392aa31da45864d664ff2f6ec2fb5060ce200f50f17aef8b13a1905c841f08bd4aabdbee033fc4673ef3d500ee2561bc45700c36eafcc1fd9d5159217161dfbb0cbaa90ff96e7638614b385070990cb50919ebf315acf1b2fe4ad46facd323",
+    "ca2d4ff99c5b301a651cc95fb08dbc99e32d987d2926bed68c5782102186ad2bb3fc244f575569bc71331b21c0d7baa30552202e79de0505358716560dc382c0bfa61017fb79d36cacef8d6cc6480fcb9a30fa130eff1944862f9a93f21c53b1c363c8bedd9c2b898bb8f65100051d9b3517ae4416c7889cf6222fe83f82abcd",
+    "ca608359092102135abcc9d6bba2614e344bba247ae0612247db6f67ec825a76e3ddcfecffd100598ec930496b91989fdc52c3563224797900e8e0ec6a3a624d18313a17033a709103a0da6e32720d0ec4d065f6f5de6ff5c650e1308a437ea274b8b977f22a08f5cae363fc55700b1a407010354e802a14d00b445a4ec30957",
+    "ccc665d9c7b8760f517f373916d5ce4478307a713c6f809bc96622dc26fc45b2c2aa8b8a620199b380d1ed96a6bbdb1eeb559028c410c38d77e56a9de2af4fa45ada2ebcdbc8705c995df23f18cd5d0323ed2be7feef7575d4df12b68e615be83b89a516511572ea7265298a32878d5574b93d72a8b2e77c91f9331f5a8e0a01",
+    "cfe00a23646188dc1ec9b2690fae17d134e937f956423668d523593c0fce5fdeae690112cb89eee953a153624f6a3383546b7caaadb21282d56cbfe43a1ec2e987c4fb524dea3ca08b8f02daf9365d4da1d9f74e8b0ad161769045b0ae089935cc9588197fc4ba0a53bce44cf2419a931a91e2a59bb30611434cc2f1545b390f",
+    "d5d6634527ee3d9d8a4dfa3ce5972a05ed7cf1689648ba85a85185f9cb006960d6cca5febae29b442f9580152dab1a1a270b83bd533d42fc8ec7f559c75eb99d2b5e9be540362a70ccaa85f9559f137cab9639fed37bfa6142f0ba094e73a779d1425f127989824533073e89a6510551e83f50bbba4a1dfd3ad706894bad02e5",
+    "d669c29102d57137aa3d58685df13a0613e741759376fda94f44ba5ebec166d42b29662dfed764a914bc1171ad4b77c032b835c52f326f7e7629dc35eb4309166c6f436a46a8135a6424cb126f43d2a1fb08672a3ad6a9b1ff85e6eac8ef00345f449fa5ecb20050d7cb62460e35e80a3d4f347725dd2824630e0f2bfe0f7ee3",
+    "d80285b2d77f188fbec5bb1bef681e3fd45429cb7e3261a64603f9483eff9597011b49d99a626858272373168b91555fe67e2b64b18c0af78f033fcd02d56404f0aedd8a1045e23768564df4e7a353cd217e31d20a3cca993f096742decb46ce79235889683bc0d0910ec478b11846d29677a5a1b36f3af378a135576d7b3cb3",
+    "d94cbebaf16bef5ac627c11a38451e841fe46360615d7116f07cd2a98c505d659c1b1f8e860fe84c36a9666eee84f20e68566ecab3dfe0a35bb24de702aa4c9fc56c2d4b7b1597b1befd1fad8212bbea6829b41b0895be63470b4a4ab596e97a0216c57d2b5c2ee95a4e96dc6051c6c87a7be38210a1e557ad2fa162c68aee63",
+    "da43602fbd8f47a6602a906763e4db8c1ec3b3ba3e61b878f0bc4a72536793eeaaf41d6783640de48f9d4bf282277ea0ea325b289313a083cfeaf623518911fb7d2e6201936fe5220d30148f57922f41c48a6a579e0adb6df5d190465aa142d8d0a4d96314be8521ee99b0462bdf87f06af14708fc2275f1f306374ea77932b3",
+    "dd88a1cec83d8bb8dbfe69ba66b9d912679a78ef9a8fe31e8769b536cc8a142a12b5f8dbf28393cd82fc88e8b661fb1dfb730c9602f0b48a5969c025f3d44f068947e17ccb74494d71d135273330442ea450c4a640783099e2f0bfd5c40edb4e56bcca2131136ea2e5a3c918d40d46785d0b1e9e834f37653ff63b0405165b8b",
+    "e455c4bb701f9ef8058e6c19b84c9243c461f995a6cf15d81f990f5a8ec0fc3315c0ee86df8c7ee41aeafdd2368f15fbf10e9097dea570fd3f7f58cd3f54005515eedbf47a59d99444d6677a667c75578b06ee69ab5e66eadebeb81d13b87228a74d1c21a7f5b6ebcc1d653299db8924e1778d8cd6f477b4b22fd1c5e7450169",
+    "e47cf2d3300229365f15030e2953e0b5471098cadee916a1a250ae434b4e796fca6c42fa6e6b31cd8034dbaa87bb5fceccf898aae1ae4b83fff9c74a4740b911acfb0b1a673ce7e770c291f77ef1c54ae95ef4ca0c3f4e0b3815557f550e90020a9b1c71d8045848c6ea4044db058ec463828e70c1dc7bf9f1d17847df086697",
+    "e722b9396d977fabf544851281a43d892a88b9a62ab1166cb10871ed4fcaa976ec62b059f92f04ef748a01f52e3e7e58c737fff1e8155d991dce876c9830e3859293de8bc2e37a366d7b2b9bbaaaf481e1f372ca08cf63269eea92361a75bbac089a38cb7db201ea2e2d85e8d77969b86cdb8275aae69b48d02d7feba33a9b63",
+    "f28d7b2af99cb859ccf7a667969d7e85e8928d0a6bdfff2eea7f2b837ec6273053a35b4c3f13a50b0a4c72a1e9f026d182b3dbed93da1b7d5a4601d80c28095fcb64ab0a775115829d872386774958f9fc33e68f0e010d68470e40533649b202ad5e0c25af22a74ca9cad221132a1a0f5e019f6c02acd44aba149df05e51014d",
+    "f573b9a3dab2ea70e95544748b5d81c6eb4e7248afafec8e732465a13541fa6ab5b30d8f65f7ff4e4c44c3d8a1449e8c9310d442c0c0d033e436d51977cf832c8290bce788bb35d4fff8aca13d4a2dd05b02121bc2e34ea71923c090f244bd74d4795b5c3491313489ddd5c62802968304a99ec78cec6ea5102e350272f27e8f",
+    "f6c41bc322cbf2c8e58ea25a0195d07b0bcdcdb63ab597145b10bdb8e6dd8e1ca1a9e0c474d28c59602fb462c484ddcf51aa868c5f1da0bb2e5d73143a0130dcaa10a01ee22c78435b2ca520b082ef022c758e8c932e47c18bbad5c6bc05a266164285f86efd3bca29e0ead962d9db8f4f691be29762a3231c78e9d87d8b43a1",
+    "f7ab7038a15b383d63da8101860fbc204eaced768543fee707a7ca6fde8f46553ab68ddb11c51974a09a7526a93146f7dd336d63776b4a7e1214edf0a33345dde9d2b9fa98d26e386ce45e1515a40cf3d87a564fe5a0cdf8b4bae858ed2e35d600eed098c03ed02c222e4138d34e2babc881faad21c7a5d5818e2d6ebc635a1f"
+  ],
+  "affected_certs": [
+    {
+      "fingerprint": "030C0A3B2E9B881E2B4D8A481425610FB98FABF5D554E70028C6D9471A0DBD68",
+      "serial": "327599C95CA7D131",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140075-14-20240615161101,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "181A1F6006F9C09EEAB9D81A056FA0AA1EF321E3FB405C41D4A74F023815A070",
+      "serial": "226F0CDA63F6CC87",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0170046-14-20190531023223,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "23C2FE8ACEEF2625A1656B90C9E3245C42B4A53E2C990948B43449598C38AB5B",
+      "serial": "52DA0F975A1C2F29",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140035-14-20211206050439,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "32E0CBBD22A39FB4FFEC7A8D20AADB30624D519146BD03CC8C58540DF8DBE6D7",
+      "serial": "14CC5C672C70F037",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140039-14-20180623103327,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "3709CA84C0F43652849C87E3972478F0A7A7F911325000C3C27D7B0B763BD7CC",
+      "serial": "1075D04C83EDC4CC",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140050-14-20230101112434,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "38F0A110AD7AA5559AF4877F8F650B3E059459CAEBB6114E8D28E88A5A3F8334",
+      "serial": "6E560B451FC2595D",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140054-14-20240719070827,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "4FA0F45B6D98E44B547F64515732164DBEA54EF7FCC34E6B1966BC0A3B7AC8C2",
+      "serial": "5E8C6B3EF2A23C22",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140086-14-20240516081709,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "7020453B381467C62D2891456EF2E746AB531F49AF1166AED1093A71491C5B97",
+      "serial": "76B037AACDF1585E",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0170038-14-20210216115531,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "79B9019565C3AC73F1839034387C3346C76720907026ED7F2C24470BBB373EF1",
+      "serial": "2945F906529705F6",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0170007-14-20171215063836,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "8EBF0CCEF70A727A52640730AA6C54BF05E7CDE251B269C3C6289BF50D466CB6",
+      "serial": "1F0053CE6766A0EB",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140093-14-20190124092846,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "8ECA985B1689D14C523DC63999299166D63E91F38E1CB982C9CA94D1B4D2E802",
+      "serial": "146D74F68242DDD0",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0190031-14-20200120075135,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "8F69E315A596231943E1D6C249586D540D1FB6A3BD85C800B0759DBB5564CF12",
+      "serial": "451CB37BA68CC39C",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140083-14-20180326023721,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "B1D7208449236BE410CC79412CFD61D1B54DE3441BD53376BE7D94195BDDEAF3",
+      "serial": "6673F8423566FE2A",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140100-14-20240112161700,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "B23470431923791E8C21E9B09C158FB6A0E5557F831041EFFEFB72CA83C4E6F2",
+      "serial": "27F6BC1F57BD2EC9",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140083-14-20171213021521,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "C974DA5450F8AD1CF135D03ADD7E32E205CD001C63B8BC04F92C6A237A46DC02",
+      "serial": "7B2BF45CFCB91B6E",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140093-14-20181026092735,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "CCC44E88FBC0EF57CCC31336F6EE56F2EE2FE7791DB3558F256DC59308135D21",
+      "serial": "42CDAF1FE1DAE616",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0190038-14-20230822002724,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "CD07FD8D367F07AAC318F9BA810AB05CE7E0EEAF917268E92AAEB412E19FDA63",
+      "serial": "5B29E47D9CA6BFF2",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140037-14-20190122060946,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "DF56DC2E2A9ACC56BB43D7F1EFEDC0ABD86667AA57E6541E7DFE6D492DBB3B0C",
+      "serial": "35DC5A6EC7F04FBC",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140029-14-20160504081945,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "F6C9D1AA366D19B2016556BE8A228424DCAA87022E4935F1061FE69D9935C1DF",
+      "serial": "1F89706EE06852FB",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140089-14-20190531073445,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "F748BA48FDB8C550A605FF8468A801A1DA7C31B21175059A5666A90C0421A6E5",
+      "serial": "33E7B6FAA0176652",
+      "category": "fermat",
+      "subject": "CN=CDS DZHZB0140086-14-20240515083826,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "038122FA73F46135770D0B7E9E46235735EA4990305250771FEB6BC501095E0C",
+      "serial": "2EFE655C38E0E0B5",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140039-14-20180128073749,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "11F0EE3013BE4214A88021E0D231F5F4FB90B8BDA98E9D00208ECE53691F9438",
+      "serial": "567FD32378C08FA2",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140074-14-20180301104123,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "123C820AD809F59A6400E69B25DE856A96720E43C57557D3EA76BFBF3478079F",
+      "serial": "565B16AFF398235A",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0190038-14-20200526070104,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "161B635E31879D26C48DE8806BE0A8CC260867AC813D38EE12D9D5D5AF3BEAE7",
+      "serial": "7CBD9289E56681C4",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140069-14-20250614091335,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "165B850D8C2264AD5691565CBB4F376867CB017DD2D356289617F8488E46221D",
+      "serial": "6D1825A7378A7908",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140020-14-20230709021921,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "25B8F3EA831E5E4830B474D82295EBE69701C8D4EB901BC5341A3745E6D684DE",
+      "serial": "5E3FC24D8D1539BA",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140054-14-20180417074234,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "265FD9EC7471601CB2685946DCFDDF12DCBDA7C8542AFFB52428849C7970CE0E",
+      "serial": "657744D3EF9CC699",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140086-14-20240530043931,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "3209DA8023372E113E30A3F436D68188BEDDCF69E7FD6F5FE1138EBEB59BDBFD",
+      "serial": "4EFBAE2B778F2AA5",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140086-14-20240909072354,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "4171A7A571122DA7B48AC65F04B256E95D6A38A14A76123A6F29223DC48E09C6",
+      "serial": "1C8CEA26DD91B7C6",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140090-14-20240530104645,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "437C7AECD6CE96458182C5DE1492E91A5D879544E5591328DA7497920C1687BB",
+      "serial": "51CBEAC0CEFF0432",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140085-14-20181027025927,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "49EE08FE0FE6DE958CF53B4CC441B25C49F9830A24AAB76FDEE0EB68E7CF4FEA",
+      "serial": "2B85E4B83773FFBE",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0190031-14-20240912131143,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "4AF04A6E504065E17F86861767DEC2B86501C190EE3DFF40E719E7F8F19CAD4C",
+      "serial": "3448B76A46D00AC4",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0170014-14-20240913231430,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "4D81F6C4416FA1DD1061B7B5FDCAA5AAC7AA8A333881B8108132211EAF4EBC30",
+      "serial": "6A4E86F7082F1E1E",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0190031-14-20240912131145,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "4FBA67E73636595D9A0167EC52B4EECD478823B2CFCFE103A92382A932D40181",
+      "serial": "48ED766772C961EF",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140033-14-20211201140254,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "63F92FF7CD222BD234659B183D983650CA7D5682984B4493CE7554A6009F22CB",
+      "serial": "37C9F71BB450CB06",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0170007-14-20190227091714,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "7658F37309792ED64C4B76FFD1F5B690861CB58E1DEB33A3663688F21F0B8275",
+      "serial": "21BDA1146B299D9B",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0190038-14-20200526070107,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "7A6DF63593DF6D7B942FC7C39B87E77F93819B091BED5242164D4D8A9BA78C40",
+      "serial": "6D208BB76B39A194",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0170007-14-20190227091705,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "7D13D6E5C6A8CD5E7C16E8930516B3FE35BEC3740598F6BB323CE878DFEF9400",
+      "serial": "19D41830C3077A79",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140070-14-20190121075553,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "7D3F205105197ED82876BC6C9CF8387281ECF1EC5F4B88131C9F42344E396C5E",
+      "serial": "5FEB71D375FC3830",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140033-14-20211201140255,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "7ED4BC8AD3DF2F1089E96E117A43AB41F76CC580E46240A0A09C51BD01F09DA3",
+      "serial": "6CE446479F18CC57",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140037-14-20170410102539,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "8BDBC7BA95F5ACEB03DD8ADC632AE845A275742B17DDC8124B00D6E5B7DA1BE6",
+      "serial": "38211A8BD9E0833D",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140074-14-20180301104122,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "9107DAC050B7A2A2C8B0E2DA2B6BB8D14B65AF45920C14BDF7317CDF7FE22AFD",
+      "serial": "28AA8621733BB6A1",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0190038-14-20200731020759,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "9F24E8CCE605CA4EE0E34686CB44B0C461B5934F8733905116F809AA35DAA010",
+      "serial": "5CF050D7EC8F75FC",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140020-14-20230709021920,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "A5FEAE9628EA029DAF25710933FCDA58AD32B395976BFE2CB7007D26C4C52634",
+      "serial": "6AB1B957C315720F",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0170024-14-20181027025925,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "A7C1F1A5D2564D9380E18D4AFB39EC5E5F173DC77AB55FB23FBFA172C511F842",
+      "serial": "525F768FEF34058A",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140070-14-20190121075552,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "B6546A08C5B11A45A14D208F5553E8B87CECAFCDDCF6EED850033F8D3D760218",
+      "serial": "363EBC21DFB2063A",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0170014-14-20240913231426,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "B99ABC5AF8629EE14BF88353A9250E21214FF93211C3E464857FE449DD303161",
+      "serial": "136857CCCB1BB981",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140086-14-20240530104646,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "BADE8EBE48B6D87E680CF172AC7D854CA3BD970EE3DD48368C22E90D2B5AF573",
+      "serial": "1C973C19CC5E6272",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140039-14-20180128073748,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "BFC342404AFBF50A3C4E485A10D295FC2B4E09CCC9D26869163D4D74F1B58211",
+      "serial": "5E59113C37AE3289",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140020-14-20190904031856,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "E44FD6CDF80CF182B33A53C3E7A12853F4B1D30FC34A4E443B501C2B4E831D1C",
+      "serial": "5081F88CA996F29F",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140084-14-20180417074232,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "E9C99257431CE1AC92212F1313D3FBC01D556D6E05512FD269889D8D0FBC6596",
+      "serial": "4225284F6AB3EB44",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140086-14-20240909072353,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "EC89BF9FA195AC76C4125A172B283571A687E59364998C3FB08313E674E24145",
+      "serial": "3E012F1EB2CE6377",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0190038-14-20200731020758,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "ECC0EA96C9D661C91B0A21B0E484FA7094D3FECCB78377CAF2D13EBD2B5B3E3C",
+      "serial": "25433A8FB0E616B8",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140037-14-20170410102536,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "EEF40604DFC7A2940885C0D46AF123F8398BC8F326F02241BC9A02B6B0950EF7",
+      "serial": "7F694CC39F232029",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140075-14-20240530043929,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "F6B680492D6CE8611797B3DF09EED313628E4AAFA2017213FA5760CB7B95E7F3",
+      "serial": "178D3FCCF9A76715",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140069-14-20250614091331,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "F73C4443F0127F26F422EEDF852DBD5517C92B9F9D34E5F9010BCBEB0051D235",
+      "serial": "3F017AD3D9B6A16B",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140058-14-20181026112848,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "F85548CFBCAA9D324CA4D0F05B173000257F2BFE36572D92E0E5BA71FDE45052",
+      "serial": "3CFE2E49F8C53766",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140020-14-20190904031851,OU=Passport,OU=National Immigration Administration of PRC,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "FFD4FE2EC045D20F53C6C2FDE2F0C1F5BEB09A072CE23A32458B5B46B72FCBE0",
+      "serial": "33E65D11A18B9C5E",
+      "category": "gcd",
+      "subject": "CN=CDS DZHZB0140058-14-20181026112845,OU=Passport,OU=Ministry of Public Security,O=Chinese Government,C=CN",
+      "issuer": "CN=China Passport Country Signing Certificate,OU=China Passport CA,OU=Ministry of Foreign Affairs,O=Chinese Government,C=CN"
+    },
+    {
+      "fingerprint": "8A279593E0B037CCEC89C7355336ED2AEC1093E34072743581E89E5C21FF1917",
+      "serial": "60556228",
+      "category": "roca",
+      "subject": "C=KP,CN=CSCA",
+      "issuer": "C=KP,CN=CSCA"
+    }
+  ]
+}
